@@ -1,0 +1,15 @@
+{
+    "version":  1,
+    "non_gem_cutoff":  -1.22,
+    "clear_cutoff":  0.8912975788116455,
+    "scope_cutoff":  0.885,
+    "scope_enabled":  true,
+    "strong_warning":  false,
+    "scope_warning":  true,
+    "resnext_sha256":  "809a0352a83396b0e259857590097f0c0d8180ee50933eda9227e3b848223be5",
+    "sha256":  {
+                   "mobilenet_v3_small_x1.0.pdparams":  "f3f2417aa6e82876b5889cb0e4eb72fd7b83d59f5633080b32f99bfdf7c5c11c",
+                   "logistic.npz":  "89e0f35e5eac4e7f683a5c4275a444a9e78205f48fcb10184df853eca12704bc",
+                   "scope_bank.npy":  "3c01f4a0b1c84f1c0bf9c9bed92221820b35e79a41b9f57530d8e42c25e03822"
+               }
+}

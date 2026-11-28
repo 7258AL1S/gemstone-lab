@@ -1,0 +1,117 @@
+[
+  {
+    "name": "emerald.jpg",
+    "source": "Emerald/emerald_0.jpg",
+    "class_name": "Emerald"
+  },
+  {
+    "name": "labradorite.jpg",
+    "source": "Labradorite/labradorite_8.jpg",
+    "class_name": "Labradorite"
+  },
+  {
+    "name": "malachite.jpg",
+    "source": "Malachite/malachite_4.jpg",
+    "class_name": "Malachite"
+  },
+  {
+    "name": "sapphire-blue.jpg",
+    "source": "Sapphire Blue/sapphire blue_8.jpg",
+    "class_name": "Sapphire Blue"
+  },
+  {
+    "name": "rhodochrosite.jpg",
+    "source": "Rhodochrosite/rhodochrosite_1.jpg",
+    "class_name": "Rhodochrosite"
+  },
+  {
+    "name": "alexandrite.jpg",
+    "source": "Alexandrite/alexandrite_33.jpg",
+    "class_name": "Alexandrite",
+    "sha256": "431a9b5b1f6f0cf77104eb9f71f23830f1b496c4251d4d3314eefd27138f060c"
+  },
+  {
+    "name": "beryl-golden.jpg",
+    "source": "Beryl Golden/beryl golden_25.jpg",
+    "class_name": "Beryl Golden",
+    "sha256": "196e47fa8c4347980117bcf9c091790ae9d8def27d3a395c4dea4c5530ad44c6"
+  },
+  {
+    "name": "carnelian.jpg",
+    "source": "Carnelian/carnelian_0.jpg",
+    "class_name": "Carnelian",
+    "sha256": "d99dce088eac03ed3d369d1ffa357fe8c52e354806ec2649f177c77f924f75d1"
+  },
+  {
+    "name": "cats-eye.jpg",
+    "source": "Cats Eye/cats eye_15.jpg",
+    "class_name": "Cats Eye",
+    "sha256": "5081a0a340e8bc59097a1e13b7c41725950f25c4c98433d4c11852ebab2f6505"
+  },
+  {
+    "name": "danburite.jpg",
+    "source": "Danburite/danburite_31.jpg",
+    "class_name": "Danburite",
+    "sha256": "fa4585a3b1eee4709104ad81665ac1aa349b41b8be847b09d913ba7e6d77f5d3"
+  },
+  {
+    "name": "diamond.jpg",
+    "source": "Diamond/diamond_32.jpg",
+    "class_name": "Diamond",
+    "sha256": "52765568eee32df4d0c5df274b2b03ce19d0c9075e11d08cae58fc7373309397"
+  },
+  {
+    "name": "fluorite.jpg",
+    "source": "Fluorite/fluorite_24.jpg",
+    "class_name": "Fluorite",
+    "sha256": "0bf6c7f594f8fef45982ba843a88d2ea1a915d45ea56923e2e555288af5739c7"
+  },
+  {
+    "name": "hessonite.jpg",
+    "source": "Hessonite/hessonite_15.jpg",
+    "class_name": "Hessonite",
+    "sha256": "a5473d6687e14c5ae3062c703d6f81338c6c6fae329a577c8a91af8cd68f043b"
+  },
+  {
+    "name": "jade.jpg",
+    "source": "Jade/jade_7.jpg",
+    "class_name": "Jade",
+    "sha256": "08d2f2b440164e402eb7a374b02d3cbb1c51c21cdb4cc715a28af654ea9f1aa0"
+  },
+  {
+    "name": "kunzite.jpg",
+    "source": "Kunzite/kunzite_23.jpg",
+    "class_name": "Kunzite",
+    "sha256": "119d5940a4aacfce9d35f8760d6befc78ec51ff22e27f1647695adf99f805cc2"
+  },
+  {
+    "name": "onyx-black.jpg",
+    "source": "Onyx Black/onyx black_0.jpg",
+    "class_name": "Onyx Black",
+    "sha256": "59cb6bdacd0f1ce56fba02d4a0b00e13615276e56fbe07af117c44a2046b3eb5"
+  },
+  {
+    "name": "pearl.jpg",
+    "source": "Pearl/pearl_15.jpg",
+    "class_name": "Pearl",
+    "sha256": "3364d229c9d1a30b140be634aecb2967668e0938e3c4ecea218cd0a44cb61ca7"
+  },
+  {
+    "name": "quartz-beer.jpg",
+    "source": "Quartz Beer/quartz beer_16.jpg",
+    "class_name": "Quartz Beer",
+    "sha256": "0f4c4f56448c133c85847376941911b10d54d0f34f3de0137e2ff80c1620f165"
+  },
+  {
+    "name": "tanzanite.jpg",
+    "source": "Tanzanite/tanzanite_0.jpg",
+    "class_name": "Tanzanite",
+    "sha256": "a18f44c7622eb8347cc160d929a2030ff1adf9e02be2515ff06fa5189cf43b79"
+  },
+  {
+    "name": "zircon.jpg",
+    "source": "Zircon/zircon_9.jpg",
+    "class_name": "Zircon",
+    "sha256": "2be53850b855d496cd0de52db3af78c9877a292dee859fd904776cd3f8dde83d"
+  }
+]

@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+.local-run/
+frontend/node_modules/
+frontend/dist/
+frontend/playwright-report/
+
+# Local research, dependency caches, runtime output, and credentials
+/research_artifacts/
+/CNN_Model/wheelhouse/
+/CNN_Model/evidence/
+/frontend/22.18.0
+/frontend/test-results/
+
+# Runtime assets kept out of the source release
+/CNN_Model/best_model.pdparams
+/examples/*.jpg
+/warning_assets/*.pdparams
+/warning_assets/*.npz
+/warning_assets/*.npy
+
+.env
+.env.*
+!.env.example
+*.log
+*.py[cod]
